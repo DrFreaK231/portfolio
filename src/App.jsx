@@ -9,87 +9,116 @@ const navItems = [
 
 const experience = [
   {
-    years: "2023-2024",
+    years: "2023 – 2024",
     company: "Myanmar National Airlines",
     role: "IT Support",
     details: [
-      "Diagnosed and troubleshot desktop hardware issues by isolating faulty components, disassembling systems, and coordinating repairs or part replacements.",
-      "Installed and configured office network cabling, including Ethernet cable crimping with standard T568A/B wiring for stable connectivity.",
+      "Diagnosed and troubleshot desktop hardware issues by identifying faulty components, performing system disassembly, and coordinating repairs or replacements.",
+      "Installed, configured, and maintained office network infrastructure, including Ethernet cable crimping using T568A and T568B standards.",
+      "Provided technical support for end users and assisted in maintaining reliable workplace IT operations.",
     ],
   },
   {
-    years: "2023-2024",
-    company: "Ace Plus Solution",
-    role: "Junior Spring Developer",
+    years: "2023 – 2024",
+    company: "Ace Plus Solutions",
+    role: "Junior Spring Developer (Internship)",
     details: [
-      "Integrated Spring Boot with JSF to move the application toward a RESTful API architecture and replaced Jasper reports with a React PDF viewer to improve load speed.",
-      "Handled backend work across Spring Boot, JPA, entities, and security while contributing to frontend tasks and learning insurance-domain product flows.",
+      "Contributed to enterprise application development using Spring Boot, Spring Security, JPA, and relational database technologies.",
+      "Assisted in transitioning legacy applications toward RESTful API architecture by integrating Spring Boot services with existing JSF systems.",
+      "Replaced Jasper Reports implementations with React-based PDF viewing solutions to improve application responsiveness and user experience.",
+      "Worked across backend and frontend layers while gaining practical exposure to insurance-domain business processes and enterprise software development practices.",
+      "Participated in API development, security implementation, database integration, and application maintenance activities.",
     ],
   },
   {
-    years: "2020-2022",
+    years: "2020 – 2022",
     company: "Yoon Han Thar",
     role: "Mobile Developer",
     details: [
-      "Built cross-platform mobile applications with React Native for Android and iOS, including interactive features for public-facing government facilities.",
+      "Developed cross-platform mobile applications using React Native for Android and iOS.",
+      "Implemented interactive mobile features and user interfaces for public-facing applications.",
+      "Collaborated with stakeholders to deliver functional and user-friendly mobile solutions.",
     ],
   },
 ];
 
-const skills = [
+const skillGroups = [
   {
-    title: "Frontend",
-    value: "HTML, CSS, JavaScript, React.js, TypeScript, React Native",
+    title: "Backend Development",
+    value:
+      "Java, C#, .NET Core, Spring Framework, Spring Boot, Spring Data JPA, Spring Security, Spring Authorization Server, RESTful API Development, OAuth2, OIDC, JWT Authentication, Event-Driven Architecture, Microservices Architecture, Resilience4j",
   },
   {
-    title: "Backend",
-    value: "C#, ASP.NET Core, Java, Spring Boot, Spring Security, Spring Data JPA",
+    title: "Frontend & Mobile Development",
+    value:
+      "TypeScript, Next.js, React.js, React Native, JavaScript, HTML, CSS",
   },
   {
-    title: "Database",
-    value: "MySQL, Microsoft SQL Server",
+    title: "Database Technologies",
+    value: "PostgreSQL, MySQL",
   },
   {
-    title: "Tools",
-    value: "Docker, GitHub, Figma, Postman",
+    title: "Messaging & Event Streaming",
+    value: "Apache Kafka, RabbitMQ, Spring Cloud Stream",
+  },
+  {
+    title: "Cloud & DevOps",
+    value:
+      "Docker, Kubernetes, Helm, AWS S3, Git, GitHub",
+  },
+  {
+    title: "Observability & Monitoring",
+    value: "Grafana, Prometheus, Loki, Tempo, OpenTelemetry",
   },
 ];
 
-const languages = [
-  ["Burmese", "Native"],
-  ["English", "Fluent"],
-  ["Chinese", "Intermediate / HSK 3"],
-  ["Japanese", "Basic"],
+const capabilities = [
+  "Design and build scalable backend systems",
+  "Develop secure authentication and authorization services",
+  "Implement OAuth2, OIDC, and JWT-based security solutions",
+  "Design and develop REST APIs",
+  "Build event-driven systems using Kafka and RabbitMQ",
+  "Develop microservice-based applications using Spring Cloud",
+  "Design relational database schemas and data models",
+  "Implement fault tolerance and resiliency using Resilience4j",
+  "Containerize applications with Docker",
+  "Deploy and manage applications using Kubernetes and Helm",
+  "Build web applications using React.js",
+  "Build mobile applications using React Native",
+  "Integrate cloud storage services such as AWS S3",
+  "Implement observability, monitoring, logging, and tracing solutions",
+  "Design API Gateway architectures and service communication patterns",
+];
+
+const learningJourney = [
+  "Spring AI",
+  "AI Application Development",
+  "Large Language Model (LLM) Integration",
+  "Retrieval-Augmented Generation (RAG) Concepts",
+  "AI Agent Architectures",
+  "Statistics and Mathematics for Artificial Intelligence",
+  "Advanced Kubernetes Operations",
+  "Production-Grade Helm Deployments",
+  "Cloud-Native Design Patterns",
+  "Distributed System Design",
+  "Platform Engineering",
+  "Advanced Observability Practices",
+  "DevOps and Site Reliability Engineering Concepts",
 ];
 
 const education = [
   {
-    years: "2024-2025",
-    course: "Chinese Language Program",
-    school: "Pu'er College, Pu'er, Yunnan Province",
-  },
-  {
-    years: "2025-Present",
-    course: "Diploma in Business (Information Technology)",
-    school: "Ace Tek College, Singapore",
+    years: "September 2026 – Present",
+    course: "Bachelor in Computing",
+    school: "Strategy First University",
   },
 ];
 
 const certifications = [
   {
-    title: "Spring Security Zero to Master along with JWT, OAUTH2",
-    issuer: "Udemy",
-    note: "Completed April 4, 2026 with 24.5 total hours.",
-  },
-  {
-    title: "Statistics & Mathematics for Data Science & Data Analytics",
-    issuer: "Udemy",
-    note: "Completed March 2, 2026 with 11.5 total hours.",
-  },
-  {
     title: "Talent Professional Program",
-    issuer: "AcePlus Solutions Company Limited",
-    note: "Program duration: October 1, 2023 to March 29, 2024.",
+    issuer: "Ace Plus Solutions Company Limited",
+    note: "Program duration: October 1, 2023 – March 29, 2024",
   },
 ];
 
@@ -112,13 +141,11 @@ function App() {
       <main id="top">
         <section className="hero">
           <div className="hero-copy">
-            <p className="eyebrow">Singapore Based</p>
+            <p className="eyebrow">Backend-Focused Software Developer</p>
             <h1>Tayza Thiha</h1>
-            <p className="hero-role">Full Stack Developer</p>
+            <p className="hero-role">Specializing in Java, Spring, Microservices, Cloud-Native Architecture, and Distributed Systems</p>
             <p className="hero-summary">
-              Detail-oriented Full Stack Developer with hands-on experience in
-              modern web applications using React, Next.js, TypeScript, Spring
-              Boot, and SQL-based systems.
+              I design and build scalable backend services, secure authentication systems, event-driven architectures, and production-ready applications. While I also build React and React Native interfaces, my strongest expertise is in backend engineering, software architecture, and system design.
             </p>
             <div className="hero-actions">
               <a className="button button-primary" href="#contact">
@@ -126,11 +153,11 @@ function App() {
               </a>
               <a
                 className="button button-secondary"
-                href="/upload/TayzaResume.pdf"
+                href="/upload/TayzaCertificates.pdf"
                 target="_blank"
                 rel="noreferrer"
               >
-                View resume
+                View PDF
               </a>
             </div>
           </div>
@@ -146,15 +173,15 @@ function App() {
             <div className="stat-grid">
               <div className="stat-card">
                 <span className="stat-label">Focus</span>
-                <strong>Frontend, backend, mobile</strong>
+                <strong>Backend systems, cloud-native services, distributed systems</strong>
               </div>
               <div className="stat-card">
                 <span className="stat-label">Core stack</span>
-                <strong>React, TypeScript, Spring Boot</strong>
+                <strong>Java, Spring Boot, Kafka, Kubernetes, React</strong>
               </div>
               <div className="stat-card">
                 <span className="stat-label">Location</span>
-                <strong>Singapore</strong>
+                <strong>Yangon, Myanmar</strong>
               </div>
             </div>
           </aside>
@@ -163,30 +190,43 @@ function App() {
         <section id="profile" className="content-section">
           <div className="section-heading">
             <p className="eyebrow">Profile</p>
-            <h2>Building reliable applications across the stack.</h2>
+            <h2>Building reliable software systems with strong backend foundations.</h2>
           </div>
           <div className="card prose-card">
             <p>
-              Detail-oriented Full Stack Developer with hands-on experience in
-              developing modern web applications using React, Next.js,
-              TypeScript, Spring Boot, and relational databases such as MySQL
-              and SQL Server. Proficient in building secure backend services,
-              implementing authentication systems, and designing scalable
-              RESTful APIs.
+              Tayza Thiha is a Backend-Focused Software Developer specializing in Java, Spring, Microservices, Cloud-Native Architecture, and Distributed Systems.
             </p>
             <p>
-              Familiar with Docker-based workflows, application security
-              practices, and performance-minded development. Focused on
-              delivering clean, maintainable code while continuously expanding
-              practical engineering skills.
+              My primary focus is designing and building scalable backend services, authentication systems, event-driven architectures, and production-ready applications. While I am capable of developing frontend applications with React.js and mobile applications with React Native, my strongest expertise lies in backend engineering, software architecture, and system design.
             </p>
+            <p>
+              I enjoy solving complex engineering challenges and continuously expanding my knowledge in modern software architecture, cloud infrastructure, DevOps, distributed systems, and artificial intelligence.
+            </p>
+            <div className="detail-list">
+              <div>
+                <h3>What I can do</h3>
+                <ul className="bullet-list">
+                  {capabilities.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </div>
+              <div>
+                <h3>Current learning journey</h3>
+                <ul className="bullet-list">
+                  {learningJourney.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </div>
+            </div>
           </div>
         </section>
 
         <section id="experience" className="content-section">
           <div className="section-heading">
             <p className="eyebrow">Work Experience</p>
-            <h2>Practical experience in support, backend, and mobile delivery.</h2>
+            <h2>Practical experience in support, backend engineering, and mobile application development.</h2>
           </div>
           <div className="timeline">
             {experience.map((item) => (
@@ -209,10 +249,10 @@ function App() {
         <section id="skills" className="content-section">
           <div className="section-heading">
             <p className="eyebrow">Technical Skills</p>
-            <h2>Tools and technologies used across delivery.</h2>
+            <h2>Technical capabilities across backend, cloud, observability, and modern delivery.</h2>
           </div>
           <div className="skills-grid">
-            {skills.map((skill) => (
+            {skillGroups.map((skill) => (
               <article key={skill.title} className="card skill-card">
                 <h3>{skill.title}</h3>
                 <p>{skill.value}</p>
@@ -223,8 +263,8 @@ function App() {
 
         <section id="certifications" className="content-section">
           <div className="section-heading">
-            <p className="eyebrow">Certifications</p>
-            <h2>Certificates and language credentials included from the resume.</h2>
+            <p className="eyebrow">Certifications & Professional Development</p>
+            <h2>Professional training and industry development experience.</h2>
           </div>
           <div className="cert-grid">
             {certifications.map((item, index) => (
@@ -238,25 +278,10 @@ function App() {
           </div>
         </section>
 
-        <section id="languages" className="content-section">
-          <div className="section-heading">
-            <p className="eyebrow">Languages</p>
-            <h2>Communication across technical and multicultural contexts.</h2>
-          </div>
-          <div className="language-list">
-            {languages.map(([name, level]) => (
-              <article key={name} className="card language-card">
-                <h3>{name}</h3>
-                <p>{level}</p>
-              </article>
-            ))}
-          </div>
-        </section>
-
         <section id="education" className="content-section">
           <div className="section-heading">
             <p className="eyebrow">Education</p>
-            <h2>Academic and language study across Singapore and Yunnan.</h2>
+            <h2>Academic focus on computing and continued professional growth.</h2>
           </div>
           <div className="education-grid">
             {education.map((item) => (
@@ -275,22 +300,26 @@ function App() {
             <h2>Open to software opportunities and technical collaboration.</h2>
           </div>
           <div className="contact-grid">
-            <a className="card contact-card" href="tel:+6580610895">
+            <a className="card contact-card" href="tel:+959254219252">
               <span>Phone</span>
-              <strong>+65 8061 0895</strong>
+              <strong>+95 925 421 9252</strong>
             </a>
             <a className="card contact-card" href="mailto:tayzathiha12@gmail.com">
               <span>Email</span>
               <strong>tayzathiha12@gmail.com</strong>
             </a>
+            <a className="card contact-card" href="https://www.facebook.com/share/1b8tPLetQm/" target="_blank" rel="noreferrer">
+              <span>Facebook</span>
+              <strong>Connect on Facebook</strong>
+            </a>
             <a
               className="card contact-card"
-              href="/upload/TayzaResume.pdf"
+              href="/upload/TayzaCertificates.pdf"
               target="_blank"
               rel="noreferrer"
             >
-              <span>Resume</span>
-              <strong>Open PDF</strong>
+              <span>PDF</span>
+              <strong>View certificates</strong>
             </a>
           </div>
         </section>
