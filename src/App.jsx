@@ -51,7 +51,7 @@ const skillGroups = [
   {
     title: "Frontend & Mobile Development",
     value:
-      "TypeScript, Next.js, React.js, React Native, JavaScript, HTML, CSS",
+      "TypeScript, React.js, React Native, JavaScript, HTML, CSS",
   },
   {
     title: "Database Technologies",
