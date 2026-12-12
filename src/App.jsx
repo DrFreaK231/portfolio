@@ -302,7 +302,7 @@ function App() {
           <div className="contact-grid">
             <a className="card contact-card" href="tel:+959254219252">
               <span>Phone</span>
-              <strong>+95 925 421 9252</strong>
+              <strong>+959429660567</strong>
             </a>
             <a className="card contact-card" href="mailto:tayzathiha12@gmail.com">
               <span>Email</span>
